@@ -1,0 +1,14 @@
+listener_pid=22784
+listener_python_version=3.11.9
+listener_uses_project_venv=False
+listener_command_line_references_venv=False
+standalone_probe_with_listener_executable=FastAPI distribution not found
+note=The healthy running process may have a process-specific module path; its exact package environment could not be established.
+
+project_venv_python=3.11.9
+project_venv_fastapi=0.165.0
+project_venv_uvicorn=0.54.0
+project_venv_pandas=3.1.1
+project_venv_numpy=2.4.6
+project_venv_lightgbm=4.7.0
+requirements_files_found=0

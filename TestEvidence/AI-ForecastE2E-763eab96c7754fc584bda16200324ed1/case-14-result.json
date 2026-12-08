@@ -1,0 +1,133 @@
+﻿{
+    "TestCaseId":  "TC-AI-E2E-FC-014",
+    "Status":  "PASS",
+    "RunId":  10,
+    "Database":  "RetailFlowDB_Test",
+    "SqlServer":  "DESKTOP-1ST0R2K",
+    "MvcRuntimeDatabase":  "RetailFlowDB_Test",
+    "PostCounts":  {
+                       "Login":  0,
+                       "Forecast":  2,
+                       "Logout":  0
+                   },
+    "Request":  {
+                    "Method":  "POST",
+                    "Path":  "/Forecast/Run",
+                    "Outcome":  "Redirect to /Forecast/Details/10",
+                    "RetryCount":  0,
+                    "CountingBasis":  "Second UI submit in the authorized run; unique completed ForecastRun, no retry."
+                },
+    "Selection":  {
+                      "ProductId":  1,
+                      "ProductName":  "Gao tui 2 kg (test)",
+                      "StoreId":  1,
+                      "StoreName":  "Cua hang thu nghiem 01",
+                      "HorizonDays":  14
+                  },
+    "Model":  {
+                  "VersionName":  "v15",
+                  "ModelVersionId":  2,
+                  "ModelVersionsCount":  2,
+                  "ActiveModelCount":  1
+              },
+    "Run":  {
+                "Status":  "Completed",
+                "StartDate":  "2026-11-25",
+                "EndDate":  "2026-12-08",
+                "HorizonDays":  14,
+                "DetailRows":  14,
+                "HistoryDays":  63,
+                "LastHistoryDate":  "2026-11-24",
+                "MinPrediction":  "0.017",
+                "MaxPrediction":  "2.979",
+                "TotalPrediction":  "10.113",
+                "AveragePrediction":  "0.722357"
+            },
+    "ForecastDetails":  [
+                            {
+                                "Date":  "2026-11-25",
+                                "Sql":  "2.979",
+                                "Ui":  "2.98"
+                            },
+                            {
+                                "Date":  "2026-11-26",
+                                "Sql":  "0.024",
+                                "Ui":  "0.02"
+                            },
+                            {
+                                "Date":  "2026-11-27",
+                                "Sql":  "0.033",
+                                "Ui":  "0.03"
+                            },
+                            {
+                                "Date":  "2026-11-28",
+                                "Sql":  "0.020",
+                                "Ui":  "0.02"
+                            },
+                            {
+                                "Date":  "2026-11-29",
+                                "Sql":  "2.207",
+                                "Ui":  "2.21"
+                            },
+                            {
+                                "Date":  "2026-11-30",
+                                "Sql":  "0.043",
+                                "Ui":  "0.04"
+                            },
+                            {
+                                "Date":  "2026-12-01",
+                                "Sql":  "0.073",
+                                "Ui":  "0.07"
+                            },
+                            {
+                                "Date":  "2026-12-02",
+                                "Sql":  "0.048",
+                                "Ui":  "0.05"
+                            },
+                            {
+                                "Date":  "2026-12-03",
+                                "Sql":  "2.311",
+                                "Ui":  "2.31"
+                            },
+                            {
+                                "Date":  "2026-12-04",
+                                "Sql":  "0.035",
+                                "Ui":  "0.04"
+                            },
+                            {
+                                "Date":  "2026-12-05",
+                                "Sql":  "0.044",
+                                "Ui":  "0.04"
+                            },
+                            {
+                                "Date":  "2026-12-06",
+                                "Sql":  "0.017",
+                                "Ui":  "0.02"
+                            },
+                            {
+                                "Date":  "2026-12-07",
+                                "Sql":  "2.245",
+                                "Ui":  "2.25"
+                            },
+                            {
+                                "Date":  "2026-12-08",
+                                "Sql":  "0.034",
+                                "Ui":  "0.03"
+                            }
+                        ],
+    "AfterCounts":  {
+                        "ForecastRuns":  10,
+                        "ForecastDetails":  119,
+                        "ModelVersions":  2
+                    },
+    "UiVerification":  {
+                           "DetailsUrl":  "/Forecast/Details/10",
+                           "SuccessMessage":  true,
+                           "Model":  "v15",
+                           "Horizon":  "14 days",
+                           "DatesAndRoundedValuesMatchSql":  true,
+                           "AggregateTotalDisplayed":  "10.11",
+                           "AggregateAverageDisplayed":  "0.72"
+                       },
+    "Screenshot":  "C:\\Users\\User\\Desktop\\DATN\\SRC\\web\\TestEvidence\\AI-ForecastE2E-763eab96c7754fc584bda16200324ed1\\case-14-details.jpg"
+}

@@ -1,0 +1,13 @@
+﻿{
+    "DatabaseName":  "RetailFlowDB_Test",
+    "ServerName":  "DESKTOP-1ST0R2K",
+    "ForecastRuns":  9,
+    "ForecastDetails":  105,
+    "ModelVersions":  2,
+    "ActiveModel":  "v15",
+    "ActiveModelCount":  1,
+    "PairSalesRows":  400,
+    "LastSalesDate":  "2026-11-24",
+    "PairForecastDetails":  7,
+    "MvcRuntimeDatabase":  "RetailFlowDB_Test"
+}

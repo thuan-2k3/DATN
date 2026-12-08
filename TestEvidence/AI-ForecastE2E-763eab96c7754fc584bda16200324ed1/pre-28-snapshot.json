@@ -1,0 +1,32 @@
+﻿{
+    "CapturedAt":  "2026-12-06T16:13:14.9801207+07:00",
+    "Database":  "RetailFlowDB_Test",
+    "Server":  "DESKTOP-1ST0R2K",
+    "ForecastRuns":  10,
+    "ForecastDetails":  119,
+    "ModelVersions":  2,
+    "ActiveModel":  {
+                        "ModelVersionId":  2,
+                        "VersionName":  "v15",
+                        "IsActive":  true
+                    },
+    "ProductId":  1,
+    "StoreId":  1,
+    "SalesDaily":  {
+                       "Rows":  400,
+                       "DistinctDays":  400,
+                       "FirstDate":  "2025-10-21",
+                       "LastDate":  "2026-11-24"
+                   },
+    "PriorRun":  {
+                     "ForecastRunId":  10,
+                     "Status":  "Completed",
+                     "HorizonDays":  14,
+                     "Model":  "v15",
+                     "DetailRows":  14,
+                     "FirstDate":  "2026-11-25",
+                     "LastDate":  "2026-12-08"
+                 },
+    "NextCase":  "TC-AI-E2E-FC-028",
+    "BeforePOST":  true
+}

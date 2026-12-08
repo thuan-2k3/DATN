@@ -1,0 +1,98 @@
+﻿{
+    "fixture_source":  "RetailFlowDB_Test",
+    "fixture_product_id":  "[REDACTED_TEST_ID]",
+    "fixture_history_days":  63,
+    "fixture_sales_days":  63,
+    "request_post_count":  5,
+    "tests":  [
+                  {
+                      "test_id":  "FORECAST-7",
+                      "status":  "PASS",
+                      "http_status":  200,
+                      "expected_http_status":  200,
+                      "expected_days":  7,
+                      "history_days":  63,
+                      "actual_days":  7,
+                      "result_count":  7,
+                      "active_model":  "v15",
+                      "dates_valid":  true,
+                      "predictions_finite_nonnegative":  true,
+                      "statistics_valid":  true,
+                      "error_category":  "none"
+                  },
+                  {
+                      "test_id":  "FORECAST-14",
+                      "status":  "PASS",
+                      "http_status":  200,
+                      "expected_http_status":  200,
+                      "expected_days":  14,
+                      "history_days":  63,
+                      "actual_days":  14,
+                      "result_count":  14,
+                      "active_model":  "v15",
+                      "dates_valid":  true,
+                      "predictions_finite_nonnegative":  true,
+                      "statistics_valid":  true,
+                      "error_category":  "none"
+                  },
+                  {
+                      "test_id":  "FORECAST-28",
+                      "status":  "PASS",
+                      "http_status":  200,
+                      "expected_http_status":  200,
+                      "expected_days":  28,
+                      "history_days":  63,
+                      "actual_days":  28,
+                      "result_count":  28,
+                      "active_model":  "v15",
+                      "dates_valid":  true,
+                      "predictions_finite_nonnegative":  true,
+                      "statistics_valid":  true,
+                      "error_category":  "none"
+                  },
+                  {
+                      "test_id":  "FORECAST-INVALID-DAYS-29",
+                      "status":  "PASS",
+                      "http_status":  400,
+                      "expected_http_status":  400,
+                      "expected_days":  null,
+                      "history_days":  null,
+                      "actual_days":  null,
+                      "result_count":  null,
+                      "active_model":  null,
+                      "dates_valid":  false,
+                      "predictions_finite_nonnegative":  false,
+                      "statistics_valid":  false,
+                      "error_category":  "expected-validation-rejection"
+                  },
+                  {
+                      "test_id":  "FORECAST-INVALID-HISTORY-62",
+                      "status":  "PASS",
+                      "http_status":  400,
+                      "expected_http_status":  400,
+                      "expected_days":  7,
+                      "history_days":  null,
+                      "actual_days":  null,
+                      "result_count":  null,
+                      "active_model":  null,
+                      "dates_valid":  false,
+                      "predictions_finite_nonnegative":  false,
+                      "statistics_valid":  false,
+                      "error_category":  "expected-validation-rejection"
+                  }
+              ],
+    "database_counts_before":  {
+                                   "SalesDaily":  9600,
+                                   "ForecastRuns":  8,
+                                   "ForecastDetails":  98,
+                                   "ModelVersions":  2
+                               },
+    "database_counts_after":  {
+                                  "SalesDaily":  9600,
+                                  "ForecastRuns":  8,
+                                  "ForecastDetails":  98,
+                                  "ModelVersions":  2
+                              },
+    "database_counts_unchanged":  true,
+    "model_files_unchanged":  true
+}

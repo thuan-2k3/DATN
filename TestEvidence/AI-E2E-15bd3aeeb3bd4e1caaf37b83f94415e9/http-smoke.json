@@ -1,0 +1,12 @@
+﻿[
+    {
+        "path":  "/Account/Login",
+        "status":  200,
+        "redirect":  ""
+    },
+    {
+        "path":  "/Forecast",
+        "status":  302,
+        "redirect":  "https://localhost:7202/Account/Login?ReturnUrl=%2FForecast"
+    }
+]

@@ -1,0 +1,82 @@
+﻿{
+    "mvc":  {
+                "listener_present":  false,
+                "https_get_status":  "unavailable",
+                "https_profile_url":  "https://localhost:7202;http://localhost:5211",
+                "development":  "Development"
+            },
+    "database_config":  {
+                            "config_file":  "appsettings.json",
+                            "data_source":  "localhost",
+                            "initial_catalog":  "RetailFlowDB_Test",
+                            "integrated_security":  true,
+                            "environment_connection_override_present":  false,
+                            "development_override_connection_present":  false
+                        },
+    "python_api":  {
+                       "listener_present":  true,
+                       "listener_address":  "0.0.0.0",
+                       "port":  8000,
+                       "pid":  22784,
+                       "executable":  "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+                       "commandline":  "main.py (no arguments/secret values recorded)",
+                       "configured_host":  "127.0.0.1",
+                       "configured_port":  8000,
+                       "configured_timeout_seconds":  120,
+                       "openapi_status":  "200",
+                       "openapi_schemas":  {
+                                               "ForecastRequest":  {
+                                                                       "properties":  {
+                                                                                          "product_id":  "string",
+                                                                                          "history":  "array",
+                                                                                          "days":  "integer"
+                                                                                      },
+                                                                       "required":  [
+                                                                                        "product_id",
+                                                                                        "history"
+                                                                                    ]
+                                                                   },
+                                               "HistoryRow":  {
+                                                                  "properties":  {
+                                                                                     "product_id":  "string",
+                                                                                     "date":  "string",
+                                                                                     "quantity":  "number",
+                                                                                     "price":  "number"
+                                                                                 },
+                                                                  "required":  [
+                                                                                   "product_id",
+                                                                                   "date",
+                                                                                   "quantity",
+                                                                                   "price"
+                                                                               ]
+                                                              }
+                                           },
+                       "project_requirements_file_present":  false,
+                       "venv_python":  "3.11.9",
+                       "venv_has_fastapi":  false,
+                       "venv_has_uvicorn":  false,
+                       "venv_has_pandas":  true,
+                       "venv_has_numpy":  true,
+                       "venv_has_lightgbm":  true,
+                       "system_python_import_probe_for_required_packages":  {
+                                                                                "numpy":  false,
+                                                                                "fastapi":  false,
+                                                                                "lightgbm":  false,
+                                                                                "uvicorn":  false,
+                                                                                "pandas":  false
+                                                                            },
+                       "runtime_health_observed":  "200 healthy, model_loaded true, active v15, 32 features",
+                       "model_binding":  "0.0.0.0:8000"
+                   },
+    "sql_test_database":  {
+                              "verified_by_read_only_query":  true,
+                              "database":  "RetailFlowDB_Test",
+                              "data_source":  "localhost",
+                              "sales_daily_rows":  9600,
+                              "active_product_store_pairs":  24,
+                              "pairs_with_63_calendar_days":  24,
+                              "pairs_with_100_calendar_days":  24,
+                              "forecast_db_counts_unchanged":  true,
+                              "model_artifact_timestamps_unchanged":  true
+                          }
+}

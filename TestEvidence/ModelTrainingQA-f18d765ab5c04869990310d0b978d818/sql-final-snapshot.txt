@@ -1,0 +1,10 @@
+﻿Section|Name
+-------|----
+DATABASE|RetailFlowDB_Test
+Section|Status|RecordCount
+-------|------|-----------
+TRAINING_RUN_STATUS|Completed|1
+Section|VersionName|IsActive
+-------|-----------|--------
+MODEL_VERSION|v14|0
+MODEL_VERSION|v15|1

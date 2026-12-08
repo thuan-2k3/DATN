@@ -1,0 +1,258 @@
+﻿{
+    "health":  {
+                   "status":  200,
+                   "body":  {
+                                "status":  "healthy",
+                                "model_loaded":  true,
+                                "active_model":  "v15",
+                                "model_features":  32,
+                                "retrain_status":  "idle"
+                            }
+               },
+    "models":  {
+                   "status":  200,
+                   "body":  {
+                                "success":  true,
+                                "active_model":  "v15",
+                                "versions":  [
+                                                 {
+                                                     "version":  "v1",
+                                                     "status":  "inactive",
+                                                     "training_rows":  59181090,
+                                                     "products":  null
+                                                 },
+                                                 {
+                                                     "version":  "v2",
+                                                     "status":  "inactive",
+                                                     "training_rows":  59,
+                                                     "products":  1
+                                                 },
+                                                 {
+                                                     "version":  "v3",
+                                                     "status":  "inactive",
+                                                     "training_rows":  59,
+                                                     "products":  1
+                                                 },
+                                                 {
+                                                     "version":  "v4",
+                                                     "status":  "inactive",
+                                                     "training_rows":  49,
+                                                     "products":  1
+                                                 },
+                                                 {
+                                                     "version":  "v5",
+                                                     "status":  "inactive",
+                                                     "training_rows":  49,
+                                                     "products":  1
+                                                 },
+                                                 {
+                                                     "version":  "v6",
+                                                     "status":  "inactive",
+                                                     "training_rows":  49,
+                                                     "products":  1
+                                                 },
+                                                 {
+                                                     "version":  "v7",
+                                                     "status":  "inactive",
+                                                     "training_rows":  49,
+                                                     "products":  1
+                                                 },
+                                                 {
+                                                     "version":  "v8",
+                                                     "status":  "inactive",
+                                                     "training_rows":  49,
+                                                     "products":  1
+                                                 },
+                                                 {
+                                                     "version":  "v9",
+                                                     "status":  "inactive",
+                                                     "training_rows":  49,
+                                                     "products":  1
+                                                 },
+                                                 {
+                                                     "version":  "v10",
+                                                     "status":  "inactive",
+                                                     "training_rows":  109,
+                                                     "products":  1
+                                                 },
+                                                 {
+                                                     "version":  "v11",
+                                                     "status":  "inactive",
+                                                     "training_rows":  109,
+                                                     "products":  1
+                                                 },
+                                                 {
+                                                     "version":  "v12",
+                                                     "status":  "inactive",
+                                                     "training_rows":  109,
+                                                     "products":  1
+                                                 },
+                                                 {
+                                                     "version":  "v13",
+                                                     "status":  "inactive",
+                                                     "training_rows":  59,
+                                                     "products":  1
+                                                 },
+                                                 {
+                                                     "version":  "v14",
+                                                     "status":  "inactive",
+                                                     "training_rows":  109,
+                                                     "products":  1
+                                                 },
+                                                 {
+                                                     "version":  "v15",
+                                                     "status":  "active",
+                                                     "training_rows":  3708,
+                                                     "products":  12
+                                                 }
+                                             ]
+                            }
+               },
+    "models/active":  {
+                          "status":  200,
+                          "body":  {
+                                       "success":  true,
+                                       "active_model":  "v15",
+                                       "model_version":  "v15",
+                                       "model_status":  "active",
+                                       "model_features":  null
+                                   }
+                      },
+    "model/info":  {
+                       "status":  200,
+                       "body":  {
+                                    "success":  true,
+                                    "active_model":  "v15",
+                                    "model_type":  "LGBMRegressor",
+                                    "features":  32,
+                                    "feature_names":  [
+                                                          "day_no",
+                                                          "date_day",
+                                                          "wm_yr_wk",
+                                                          "wday",
+                                                          "month",
+                                                          "year",
+                                                          "day_of_week",
+                                                          "day_of_month",
+                                                          "month_no",
+                                                          "year_no",
+                                                          "day_of_year",
+                                                          "is_weekend",
+                                                          "sell_price",
+                                                          "price_missing",
+                                                          "price_lag_7",
+                                                          "price_change_7",
+                                                          "price_change_pct_7",
+                                                          "lag_28",
+                                                          "lag_35",
+                                                          "lag_42",
+                                                          "lag_49",
+                                                          "lag_56",
+                                                          "lag_63",
+                                                          "rolling_mean_7",
+                                                          "rolling_mean_14",
+                                                          "rolling_mean_21",
+                                                          "rolling_mean_28",
+                                                          "rolling_mean_35",
+                                                          "rolling_mean_42",
+                                                          "rolling_std_28",
+                                                          "trend_value",
+                                                          "SNAP"
+                                                      ],
+                                    "forecast_horizon":  28,
+                                    "metadata_version":  "v15",
+                                    "metadata_num_features":  32
+                                }
+                   },
+    "openapi.json":  {
+                         "status":  200,
+                         "body":  {
+                                      "paths":  [
+                                                    {
+                                                        "path":  "/forecast",
+                                                        "methods":  [
+                                                                        "POST"
+                                                                    ]
+                                                    },
+                                                    {
+                                                        "path":  "/forecast/debug",
+                                                        "methods":  [
+                                                                        "POST"
+                                                                    ]
+                                                    },
+                                                    {
+                                                        "path":  "/forecast/csv",
+                                                        "methods":  [
+                                                                        "POST"
+                                                                    ]
+                                                    },
+                                                    {
+                                                        "path":  "/retrain/csv",
+                                                        "methods":  [
+                                                                        "POST"
+                                                                    ]
+                                                    },
+                                                    {
+                                                        "path":  "/retrain/status",
+                                                        "methods":  [
+                                                                        "GET"
+                                                                    ]
+                                                    },
+                                                    {
+                                                        "path":  "/retrain/metrics",
+                                                        "methods":  [
+                                                                        "GET"
+                                                                    ]
+                                                    },
+                                                    {
+                                                        "path":  "/retrain/feature-importance",
+                                                        "methods":  [
+                                                                        "GET"
+                                                                    ]
+                                                    },
+                                                    {
+                                                        "path":  "/model/info",
+                                                        "methods":  [
+                                                                        "GET"
+                                                                    ]
+                                                    },
+                                                    {
+                                                        "path":  "/models",
+                                                        "methods":  [
+                                                                        "GET"
+                                                                    ]
+                                                    },
+                                                    {
+                                                        "path":  "/models/active",
+                                                        "methods":  [
+                                                                        "GET"
+                                                                    ]
+                                                    },
+                                                    {
+                                                        "path":  "/models/select/{version}",
+                                                        "methods":  [
+                                                                        "POST"
+                                                                    ]
+                                                    },
+                                                    {
+                                                        "path":  "/",
+                                                        "methods":  [
+                                                                        "GET"
+                                                                    ]
+                                                    },
+                                                    {
+                                                        "path":  "/health",
+                                                        "methods":  [
+                                                                        "GET"
+                                                                    ]
+                                                    }
+                                                ],
+                                      "forecast_request_schema":  "ForecastRequest",
+                                      "forecast_properties":  [
+                                                                  "product_id",
+                                                                  "history",
+                                                                  "days"
+                                                              ]
+                                  }
+                     }
+}

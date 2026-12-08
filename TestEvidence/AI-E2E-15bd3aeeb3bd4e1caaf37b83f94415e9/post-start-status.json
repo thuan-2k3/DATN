@@ -1,0 +1,103 @@
+﻿{
+    "mvc":  {
+                "listener":  "::1:7202",
+                "owner_pid":  15952,
+                "owner_process":  "web.exe",
+                "owner_executable":  "C:\\Users\\User\\Desktop\\DATN\\SRC\\web\\web\\bin\\Debug\\net10.0\\web.exe",
+                "dotnet_run_pid":  23964,
+                "profile":  "https",
+                "environment":  "Development",
+                "startup_confirmed":  true
+            },
+    "python_api":  {
+                       "status":  "healthy",
+                       "model_loaded":  true,
+                       "active_model":  "v15",
+                       "features":  32,
+                       "retrain_status":  "idle"
+                   },
+    "sql_preflight":  [
+                          [
+                              {
+                                  "DatabaseName":  "RetailFlowDB_Test",
+                                  "ServerName":  "DESKTOP-1ST0R2K"
+                              }
+                          ],
+                          [
+                              {
+                                  "Users":  10,
+                                  "SeedUsersPresent":  10,
+                                  "SeedUsersActive":  10
+                              }
+                          ],
+                          [
+                              {
+                                  "RequiredRolesPresent":  2
+                              }
+                          ],
+                          [
+                              {
+                                  "SalesDaily":  9600
+                              }
+                          ],
+                          [
+                              {
+                                  "ForecastRuns":  8
+                              }
+                          ],
+                          [
+                              {
+                                  "ForecastDetails":  98
+                              }
+                          ],
+                          [
+                              {
+                                  "ModelVersions":  2
+                              }
+                          ],
+                          [
+                              {
+                                  "VersionName":  "v14",
+                                  "IsActive":  false
+                              },
+                              {
+                                  "VersionName":  "v15",
+                                  "IsActive":  true
+                              }
+                          ],
+                          [
+                              {
+                                  "ProductId":  1,
+                                  "StoreId":  1,
+                                  "FirstDate":  "2025-10-21",
+                                  "LastDate":  "2026-11-24",
+                                  "SalesRows":  400,
+                                  "CalendarDays":  400
+                              }
+                          ]
+                      ],
+    "runtime_sql_session":  {
+                                "status":  "query-succeeded",
+                                "databases":  [
+                                                  {
+                                                      "database":  "RetailFlowDB_Test",
+                                                      "sessions":  1
+                                                  }
+                                              ],
+                                "matching_process_session_count":  1
+                            },
+    "http_smoke":  [
+                       {
+                           "path":  "/Account/Login",
+                           "status":  200,
+                           "redirect":  ""
+                       },
+                       {
+                           "path":  "/Forecast",
+                           "status":  302,
+                           "redirect":  "https://localhost:7202/Account/Login?ReturnUrl=%2FForecast"
+                       }
+                   ],
+    "login_post_sent":  false,
+    "forecast_post_sent":  false
+}

@@ -1,0 +1,104 @@
+﻿{
+    "run_id":  "15bd3aeeb3bd4e1caaf37b83f94415e9",
+    "database_target":  {
+                            "data_source":  "localhost",
+                            "database":  "RetailFlowDB_Test",
+                            "integrated_security":  true,
+                            "environment_connection_override_present":  false,
+                            "development_connection_override_present":  false
+                        },
+    "sql_preflight":  [
+                          [
+                              {
+                                  "DatabaseName":  "RetailFlowDB_Test",
+                                  "ServerName":  "DESKTOP-1ST0R2K"
+                              }
+                          ],
+                          [
+                              {
+                                  "UserCount":  10,
+                                  "SeedUsersPresent":  10,
+                                  "SeedUsersActive":  10
+                              }
+                          ],
+                          [
+                              {
+                                  "RequiredRolesPresent":  2
+                              }
+                          ],
+                          [
+                              {
+                                  "SalesDailyRows":  9600
+                              }
+                          ],
+                          [
+                              {
+                                  "ForecastRunCount":  8
+                              }
+                          ],
+                          [
+                              {
+                                  "ForecastDetailCount":  98
+                              }
+                          ],
+                          [
+                              {
+                                  "ModelVersionCount":  2
+                              }
+                          ],
+                          [
+                              {
+                                  "ProductId":  1,
+                                  "StoreId":  1,
+                                  "FirstDate":  "\/Date(1760979600000)\/",
+                                  "LastDate":  "\/Date(1795453200000)\/",
+                                  "SalesRows":  400
+                              }
+                          ],
+                          [
+                              {
+                                  "VersionName":  "v14",
+                                  "IsActive":  false
+                              },
+                              {
+                                  "VersionName":  "v15",
+                                  "IsActive":  true
+                              }
+                          ]
+                      ],
+    "user_seeder_analysis":  {
+                                 "seed_username_count":  10,
+                                 "all_seed_users_present":  true,
+                                 "required_roles_present":  true,
+                                 "existing_user_behavior":  "Seeder skips existing usernames; creates only missing usernames; does not update existing rows",
+                                 "pre_startup_additions_expected":  0
+                             },
+    "mvc_profile":  {
+                        "profile":  "https",
+                        "environment":  "Development",
+                        "urls":  "https://localhost:7202;http://localhost:5211",
+                        "listener_before_start":  false
+                    },
+    "api":  {
+                "health":  "healthy",
+                "active_model":  "v15",
+                "features":  32
+            },
+    "git_status_short":  [
+                             " M web.slnx",
+                             " M web/Controllers/AnalyticsController.cs",
+                             " M web/Controllers/CategoriesController.cs",
+                             " M web/Controllers/CustomersController.cs",
+                             " M web/Controllers/ForecastController.cs",
+                             " M web/Controllers/InventoryController.cs",
+                             " M web/Controllers/OrdersController.cs",
+                             " M web/Controllers/ProductsController.cs",
+                             " M web/Controllers/RfmController.cs",
+                             " M web/Controllers/StoresController.cs",
+                             " M web/Program.cs",
+                             " M web/Views/Orders/Create.cshtml",
+                             " M web/appsettings.json",
+                             "?? TestEvidence/",
+                             "?? web.PlaywrightTests/"
+                         ]
+}

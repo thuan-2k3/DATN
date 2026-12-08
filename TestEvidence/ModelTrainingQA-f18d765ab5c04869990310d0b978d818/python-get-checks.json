@@ -1,0 +1,232 @@
+﻿{
+    "/health":  {
+                    "statusCode":  200,
+                    "status":  "healthy",
+                    "modelLoaded":  true,
+                    "activeModel":  "v15",
+                    "featureCount":  32,
+                    "retrainStatus":  "idle"
+                },
+    "/retrain/status":  {
+                            "statusCode":  200,
+                            "status":  "idle",
+                            "progress":  0,
+                            "hasError":  false,
+                            "trainingRows":  0,
+                            "products":  0
+                        },
+    "/model/info":  {
+                        "statusCode":  200,
+                        "activeModel":  "v15",
+                        "modelType":  "LGBMRegressor",
+                        "features":  32,
+                        "featureNames":  32,
+                        "forecastHorizon":  28,
+                        "metadataVersion":  "v15",
+                        "trainingRows":  3708,
+                        "validationRows":  336
+                    },
+    "/models":  {
+                    "statusCode":  200,
+                    "activeModel":  "v15",
+                    "modelCount":  15,
+                    "models":  [
+                                   {
+                                       "version":  "v1",
+                                       "status":  "inactive",
+                                       "source":  "M5 Forecasting Dataset",
+                                       "trainingRows":  59181090,
+                                       "validationRows":  null
+                                   },
+                                   {
+                                       "version":  "v2",
+                                       "status":  "inactive",
+                                       "source":  "Retrain",
+                                       "trainingRows":  59,
+                                       "validationRows":  28
+                                   },
+                                   {
+                                       "version":  "v3",
+                                       "status":  "inactive",
+                                       "source":  "Retrain",
+                                       "trainingRows":  59,
+                                       "validationRows":  28
+                                   },
+                                   {
+                                       "version":  "v4",
+                                       "status":  "inactive",
+                                       "source":  "Retrain",
+                                       "trainingRows":  49,
+                                       "validationRows":  28
+                                   },
+                                   {
+                                       "version":  "v5",
+                                       "status":  "inactive",
+                                       "source":  "Retrain",
+                                       "trainingRows":  49,
+                                       "validationRows":  28
+                                   },
+                                   {
+                                       "version":  "v6",
+                                       "status":  "inactive",
+                                       "source":  "Retrain",
+                                       "trainingRows":  49,
+                                       "validationRows":  28
+                                   },
+                                   {
+                                       "version":  "v7",
+                                       "status":  "inactive",
+                                       "source":  "Retrain",
+                                       "trainingRows":  49,
+                                       "validationRows":  28
+                                   },
+                                   {
+                                       "version":  "v8",
+                                       "status":  "inactive",
+                                       "source":  "Retrain",
+                                       "trainingRows":  49,
+                                       "validationRows":  28
+                                   },
+                                   {
+                                       "version":  "v9",
+                                       "status":  "inactive",
+                                       "source":  "Retrain",
+                                       "trainingRows":  49,
+                                       "validationRows":  28
+                                   },
+                                   {
+                                       "version":  "v10",
+                                       "status":  "inactive",
+                                       "source":  "Retrain",
+                                       "trainingRows":  109,
+                                       "validationRows":  28
+                                   },
+                                   {
+                                       "version":  "v11",
+                                       "status":  "inactive",
+                                       "source":  "Retrain",
+                                       "trainingRows":  109,
+                                       "validationRows":  28
+                                   },
+                                   {
+                                       "version":  "v12",
+                                       "status":  "inactive",
+                                       "source":  "Retrain",
+                                       "trainingRows":  109,
+                                       "validationRows":  28
+                                   },
+                                   {
+                                       "version":  "v13",
+                                       "status":  "inactive",
+                                       "source":  "Retrain",
+                                       "trainingRows":  59,
+                                       "validationRows":  28
+                                   },
+                                   {
+                                       "version":  "v14",
+                                       "status":  "inactive",
+                                       "source":  "Retrain",
+                                       "trainingRows":  109,
+                                       "validationRows":  28
+                                   },
+                                   {
+                                       "version":  "v15",
+                                       "status":  "active",
+                                       "source":  "Retrain",
+                                       "trainingRows":  3708,
+                                       "validationRows":  336
+                                   }
+                               ]
+                },
+    "/models/active":  {
+                           "statusCode":  200,
+                           "activeModel":  "v15",
+                           "modelVersion":  "v15",
+                           "modelStatus":  "active"
+                       },
+    "/openapi.json":  {
+                          "statusCode":  200,
+                          "title":  "RetailFlow Forecast API",
+                          "version":  "4.0.0",
+                          "paths":  [
+                                        {
+                                            "path":  "/forecast",
+                                            "methods":  [
+                                                            "POST"
+                                                        ]
+                                        },
+                                        {
+                                            "path":  "/forecast/debug",
+                                            "methods":  [
+                                                            "POST"
+                                                        ]
+                                        },
+                                        {
+                                            "path":  "/forecast/csv",
+                                            "methods":  [
+                                                            "POST"
+                                                        ]
+                                        },
+                                        {
+                                            "path":  "/retrain/csv",
+                                            "methods":  [
+                                                            "POST"
+                                                        ]
+                                        },
+                                        {
+                                            "path":  "/retrain/status",
+                                            "methods":  [
+                                                            "GET"
+                                                        ]
+                                        },
+                                        {
+                                            "path":  "/retrain/metrics",
+                                            "methods":  [
+                                                            "GET"
+                                                        ]
+                                        },
+                                        {
+                                            "path":  "/retrain/feature-importance",
+                                            "methods":  [
+                                                            "GET"
+                                                        ]
+                                        },
+                                        {
+                                            "path":  "/model/info",
+                                            "methods":  [
+                                                            "GET"
+                                                        ]
+                                        },
+                                        {
+                                            "path":  "/models",
+                                            "methods":  [
+                                                            "GET"
+                                                        ]
+                                        },
+                                        {
+                                            "path":  "/models/active",
+                                            "methods":  [
+                                                            "GET"
+                                                        ]
+                                        },
+                                        {
+                                            "path":  "/models/select/{version}",
+                                            "methods":  [
+                                                            "POST"
+                                                        ]
+                                        },
+                                        {
+                                            "path":  "/",
+                                            "methods":  [
+                                                            "GET"
+                                                        ]
+                                        },
+                                        {
+                                            "path":  "/health",
+                                            "methods":  [
+                                                            "GET"
+                                                        ]
+                                        }
+                                    ]
+                      }
+}

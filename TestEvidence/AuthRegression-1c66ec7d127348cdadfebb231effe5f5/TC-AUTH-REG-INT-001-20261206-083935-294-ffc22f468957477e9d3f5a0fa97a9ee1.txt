@@ -1,0 +1,25 @@
+TestCaseId: TC-AUTH-REG-INT-001
+RunId: 20261206-083935-294-ffc22f468957477e9d3f5a0fa97a9ee1
+Status: PASS
+Evidence directory: C:\Users\User\Desktop\DATN\SRC\web\TestEvidence\AuthRegression-1c66ec7d127348cdadfebb231effe5f5
+CSV path: C:\Users\User\Desktop\DATN\SRC\web\TestEvidence\AuthRegression-1c66ec7d127348cdadfebb231effe5f5\TC-AUTH-REG-INT-001-20261206-083935-294-ffc22f468957477e9d3f5a0fa97a9ee1.csv
+Log path: C:\Users\User\Desktop\DATN\SRC\web\TestEvidence\AuthRegression-1c66ec7d127348cdadfebb231effe5f5\TC-AUTH-REG-INT-001-20261206-083935-294-ffc22f468957477e9d3f5a0fa97a9ee1.txt
+PrimaryFailure: None
+CleanupStatus: PASS
+Login POST count: 1
+Logout POST count: 1
+Target: EF preflight only; RetailFlowDB_Test on localhost; HTTPS localhost:7202.
+Browser: one context/session; GET only except explicitly gated Login and Logout POSTs.
+Observed approved POST count: 2
+Blocked unexpected POST count: 0
+Blocked POST paths: 
+Credentials, username, antiforgery values, cookies and PasswordHash values are never written.
+PASS: TC-AUTH-REG-001 EF preflight; expected=DB_NAME()=RetailFlowDB_Test; DataSource=localhost; HTTPS localhost:7202; actual=DB_NAME()=RetailFlowDB_Test; DataSource=localhost; https://localhost:7202; screenshot=
+PASS: TC-AUTH-LOGIN-REG-001 Admin login, antiforgery, cookie and rehash observation; expected=HTTP 302 to Dashboard; Secure/HttpOnly cookie; hash comparison only in memory; actual=HTTP 302; Admin role verified; Secure/HttpOnly cookie present; PasswordHash changed=False; hash and cookie values omitted.; screenshot=TC-AUTH-REG-INT-001-login-form-20261206-083935-294-ffc22f468957477e9d3f5a0fa97a9ee1.png
+PASS: TC-AUTH-LOGOUT-REG-001 Antiforgery logout, cookie removal and protected-route redirect; expected=POST /Account/Logout returns 302; auth cookie removed; Home GET redirects to Login; actual=HTTP 302; RetailFlow.Auth absent; GET /Home/Index redirected to Login with ReturnUrl.; screenshot=TC-AUTH-REG-INT-001-logout-login-redirect-20261206-083935-294-ffc22f468957477e9d3f5a0fa97a9ee1.png
+PASS: TC-AUTH-REG-001 POST allowlist; expected=At most one POST /Account/Login followed by at most one POST /Account/Logout; actual=Only approved auth POST paths observed; count=2.; screenshot=
+PASS: TC-AUTH-REG-INT-001 Overall; expected=All four authenticated data groups and login/logout checks PASS; no unexpected POST; actual=Status=PASS; Login POST count=1; Logout POST count=1; blocked POST count=0; secrets omitted.; screenshot=
+PASS: TC-DASH-REG-001 Dashboard; expected=Independent SQL KPIs, 7-day chart, top 5 products and low-stock rows; actual=SQL/UI match: today revenue/orders=0.00/0; month=0.00/0; products/customers=20/81; low-stock products=0; chart days=7; top products=5; low-stock rows=0.; screenshot=TC-AUTH-REG-INT-001-dashboard-20261206-083935-294-ffc22f468957477e9d3f5a0fa97a9ee1.png
+PASS: TC-RFM-REG-001 RFM; expected=Independent Completed-order R/F/M scores, segments, no-order customer and segment filter; actual=Independent SQL/C# RFM matched 4 TST26_ rows (including K066 with no Completed order); reference date=2026-12-06; segment=Champions; filtered customers=25.; screenshot=TC-AUTH-REG-INT-001-rfm-20261206-083935-294-ffc22f468957477e9d3f5a0fa97a9ee1.png
+PASS: TC-ANA-REG-001 Analytics; expected=Independent Completed revenue, daily totals, top products and store totals; cancelled and SalesDaily separated; actual=SQL/UI match: Completed revenue=8699550.00; orders=53; customers=24; average=164142.45; daily rows=19; top products=10; stores=3; cancelled revenue excluded=302000.00; SalesDaily remains separate (rows=432, revenue=8697700.00).; screenshot=TC-AUTH-REG-INT-001-analytics-20261206-083935-294-ffc22f468957477e9d3f5a0fa97a9ee1.png
+PASS: TC-INV-REG-001 Inventory; expected=Independent product/quantity/low-stock totals and exact low-stock product-code set; actual=SQL/UI match: products=19; total quantity=1532.250; low-stock balance rows=3; low-stock product rows=3.; screenshot=TC-AUTH-REG-INT-001-inventory-20261206-083935-294-ffc22f468957477e9d3f5a0fa97a9ee1.png

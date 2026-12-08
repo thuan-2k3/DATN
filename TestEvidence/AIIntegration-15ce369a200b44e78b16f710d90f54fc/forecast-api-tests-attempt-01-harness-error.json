@@ -1,0 +1,117 @@
+﻿{
+    "source":  "RetailFlowDB_Test",
+    "fixture_history_days":  63,
+    "fixture_sales_rows":  63,
+    "fixture_calendar_days":  63,
+    "request_post_count":  5,
+    "tests":  [
+                  {
+                      "test_id":  "FORECAST-7",
+                      "status":  "FAIL",
+                      "http_status":  null,
+                      "expected_days":  7,
+                      "actual_days":  null,
+                      "history_days":  null,
+                      "active_model":  null,
+                      "result_count":  null,
+                      "dates_valid":  false,
+                      "predictions_finite_nonnegative":  false,
+                      "statistics_valid":  false,
+                      "error":  "RuntimeException"
+                  },
+                  {
+                      "test_id":  "FORECAST-14",
+                      "status":  "FAIL",
+                      "http_status":  null,
+                      "expected_days":  14,
+                      "actual_days":  null,
+                      "history_days":  null,
+                      "active_model":  null,
+                      "result_count":  null,
+                      "dates_valid":  false,
+                      "predictions_finite_nonnegative":  false,
+                      "statistics_valid":  false,
+                      "error":  "RuntimeException"
+                  },
+                  {
+                      "test_id":  "FORECAST-28",
+                      "status":  "FAIL",
+                      "http_status":  null,
+                      "expected_days":  28,
+                      "actual_days":  null,
+                      "history_days":  null,
+                      "active_model":  null,
+                      "result_count":  null,
+                      "dates_valid":  false,
+                      "predictions_finite_nonnegative":  false,
+                      "statistics_valid":  false,
+                      "error":  "RuntimeException"
+                  },
+                  {
+                      "test_id":  "FORECAST-INVALID-DAYS-29",
+                      "status":  "PASS",
+                      "http_status":  400,
+                      "expected_http_status":  400,
+                      "error_category":  "days-over-limit",
+                      "error":  "WebException"
+                  },
+                  {
+                      "test_id":  "FORECAST-INVALID-HISTORY-62",
+                      "status":  "PASS",
+                      "http_status":  400,
+                      "expected_http_status":  400,
+                      "error_category":  "history-under-63",
+                      "error":  "WebException"
+                  }
+              ],
+    "database_counts_before":  {
+                                   "SalesDaily":  9600,
+                                   "ForecastRuns":  8,
+                                   "ForecastDetails":  98,
+                                   "ModelVersions":  2
+                               },
+    "database_counts_after":  {
+                                  "SalesDaily":  9600,
+                                  "ForecastRuns":  8,
+                                  "ForecastDetails":  98,
+                                  "ModelVersions":  2
+                              },
+    "database_counts_unchanged":  true,
+    "model_files_unchanged":  true,
+    "model_file_state_before":  {
+                                    "active_model.json":  {
+                                                              "length":  158,
+                                                              "last_write_utc":  "2026-11-29T18:18:39.9636748Z"
+                                                          },
+                                    "model_registry.json":  {
+                                                                "length":  19508,
+                                                                "last_write_utc":  "2026-11-29T18:18:39.9776938Z"
+                                                            },
+                                    "model_v15.pkl":  {
+                                                          "length":  879658,
+                                                          "last_write_utc":  "2026-11-26T22:10:38.0487573Z"
+                                                      },
+                                    "model_v15_metadata.json":  {
+                                                                    "length":  2134,
+                                                                    "last_write_utc":  "2026-11-26T22:10:38.0517592Z"
+                                                                }
+                                },
+    "model_file_state_after":  {
+                                   "active_model.json":  {
+                                                             "length":  158,
+                                                             "last_write_utc":  "2026-11-29T18:18:39.9636748Z"
+                                                         },
+                                   "model_registry.json":  {
+                                                               "length":  19508,
+                                                               "last_write_utc":  "2026-11-29T18:18:39.9776938Z"
+                                                           },
+                                   "model_v15.pkl":  {
+                                                         "length":  879658,
+                                                         "last_write_utc":  "2026-11-26T22:10:38.0487573Z"
+                                                     },
+                                   "model_v15_metadata.json":  {
+                                                                   "length":  2134,
+                                                                   "last_write_utc":  "2026-11-26T22:10:38.0517592Z"
+                                                               }
+                               }
+}

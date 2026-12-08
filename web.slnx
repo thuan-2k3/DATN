@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="web.PlaywrightTests/web.PlaywrightTests.csproj" />
+  <Project Path="web/web.csproj" />
+  
+
+</Solution>

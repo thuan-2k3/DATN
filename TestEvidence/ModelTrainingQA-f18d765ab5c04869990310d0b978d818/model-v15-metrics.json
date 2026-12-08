@@ -1,0 +1,21 @@
+﻿{
+    "statusCode":  200,
+    "activeModel":  "v15",
+    "type":  "LGBMRegressor",
+    "features":  32,
+    "trainingMetrics":  {
+                            "RMSE":  0.15059471742171834,
+                            "MAE":  0.03370760484801349
+                        },
+    "validationMetrics":  {
+                              "RMSE":  0.2800155015504618,
+                              "MAE":  0.06187122087556165
+                          },
+    "trainingRows":  3708,
+    "validationRows":  336,
+    "products":  12,
+    "trainStart":  "2025-12-23",
+    "trainEnd":  "2026-11-24",
+    "validationStart":  "2026-10-28",
+    "validationEnd":  "2026-11-24"
+}

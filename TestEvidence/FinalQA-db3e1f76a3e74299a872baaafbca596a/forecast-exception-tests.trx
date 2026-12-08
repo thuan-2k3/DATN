@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="05f34b28-1349-4010-a660-cc5de0558c98" name="User@DESKTOP-1ST0R2K 2026-12-06 16:41:12" runUser="DESKTOP-1ST0R2K\User" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-06T16:41:12.6122388+07:00" queuing="2026-12-06T16:41:12.6122392+07:00" start="2026-12-06T16:41:09.9357922+07:00" finish="2026-12-06T16:41:12.6552712+07:00" />
+  <TestSettings name="default" id="ee773f15-1a07-447e-974e-a26e061ead8f">
+    <Deployment runDeploymentRoot="User_DESKTOP-1ST0R2K_2026-12-06_16_41_12" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="3b3e7cd3-2c83-42a5-8191-60c9407b3d28" testId="9a12f7de-ef1b-fa5a-df29-8307e69df59a" testName="web.PlaywrightTests.ForecastExceptionHandlingTests.Forecast_api_malformed_json_is_not_treated_as_success" computerName="DESKTOP-1ST0R2K" duration="00:00:00.0113324" startTime="2026-12-06T16:41:12.5633235+07:00" endTime="2026-12-06T16:41:12.5744036+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3b3e7cd3-2c83-42a5-8191-60c9407b3d28" />
+    <UnitTestResult executionId="893dc401-ea1f-469b-a427-5035f6bce1e4" testId="f05b1cde-e88c-b3ab-e9e2-8332da86df74" testName="web.PlaywrightTests.ForecastExceptionHandlingTests.Invalid_forecast_inputs_are_rejected_before_api_or_database(productId: 1, storeId: 0, days: 7)" computerName="DESKTOP-1ST0R2K" duration="00:00:00.0028637" startTime="2026-12-06T16:41:12.5607211+07:00" endTime="2026-12-06T16:41:12.5627337+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="893dc401-ea1f-469b-a427-5035f6bce1e4" />
+    <UnitTestResult executionId="bab79385-b971-46aa-bdb2-36b88e8c5455" testId="07c5fefa-8aab-7c74-f48f-e8fad1fc2f4f" testName="web.PlaywrightTests.ForecastExceptionHandlingTests.Forecast_api_errors_include_status_and_detail(statusCode: InternalServerError, body: &quot;{\&quot;detail\&quot;:\&quot;inference failed\&quot;}&quot;, expectedStatus: &quot;500&quot;, expectedDetail: &quot;inference failed&quot;)" computerName="DESKTOP-1ST0R2K" duration="00:00:00.0035513" startTime="2026-12-06T16:41:12.5897776+07:00" endTime="2026-12-06T16:41:12.5932004+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bab79385-b971-46aa-bdb2-36b88e8c5455" />
+    <UnitTestResult executionId="c50c7444-cdb8-48d7-a6f4-6d676a39ee85" testId="ea84105d-683b-4f69-d737-9dac29d52fe5" testName="web.PlaywrightTests.ForecastExceptionHandlingTests.Forecast_api_timeout_is_propagated" computerName="DESKTOP-1ST0R2K" duration="00:00:01.0625773" startTime="2026-12-06T16:41:11.2277226+07:00" endTime="2026-12-06T16:41:12.3076094+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c50c7444-cdb8-48d7-a6f4-6d676a39ee85" />
+    <UnitTestResult executionId="40f7f68f-71a7-4111-9705-ce99b2c9c3b4" testId="6c6974b2-9ac9-7605-41b0-eda3d12aa369" testName="web.PlaywrightTests.ForecastExceptionHandlingTests.Invalid_forecast_inputs_are_rejected_before_api_or_database(productId: 1, storeId: 1, days: 30)" computerName="DESKTOP-1ST0R2K" duration="00:00:00.0000829" startTime="2026-12-06T16:41:12.5628937+07:00" endTime="2026-12-06T16:41:12.5629598+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="40f7f68f-71a7-4111-9705-ce99b2c9c3b4" />
+    <UnitTestResult executionId="022b74c5-3e1b-4119-b97a-782514aca084" testId="c3bf2e28-c1aa-e1ca-5ebc-b6e327f0df18" testName="web.PlaywrightTests.ForecastExceptionHandlingTests.Forecast_api_errors_include_status_and_detail(statusCode: BadRequest, body: &quot;{\&quot;detail\&quot;:\&quot;invalid input\&quot;}&quot;, expectedStatus: &quot;400&quot;, expectedDetail: &quot;invalid input&quot;)" computerName="DESKTOP-1ST0R2K" duration="00:00:00.0004854" startTime="2026-12-06T16:41:12.5933727+07:00" endTime="2026-12-06T16:41:12.5937617+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="022b74c5-3e1b-4119-b97a-782514aca084" />
+    <UnitTestResult executionId="9ec7cfc2-2f1e-45a5-8a1f-0f30c3e16e4f" testId="7d3d3a7b-32c6-9c90-88ca-2a5baea82b38" testName="web.PlaywrightTests.ForecastExceptionHandlingTests.Invalid_forecast_inputs_are_rejected_before_api_or_database(productId: 0, storeId: 1, days: 7)" computerName="DESKTOP-1ST0R2K" duration="00:00:00.0000441" startTime="2026-12-06T16:41:12.5630772+07:00" endTime="2026-12-06T16:41:12.5631461+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9ec7cfc2-2f1e-45a5-8a1f-0f30c3e16e4f" />
+    <UnitTestResult executionId="a36feed1-8368-406f-9406-8cda7183471d" testId="a74c547b-0bc0-ddc5-adec-aa4b7a5f8d7c" testName="web.PlaywrightTests.ForecastExceptionHandlingTests.Health_endpoint_http_error_includes_status" computerName="DESKTOP-1ST0R2K" duration="00:00:00.0150647" startTime="2026-12-06T16:41:12.5746114+07:00" endTime="2026-12-06T16:41:12.5895687+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a36feed1-8368-406f-9406-8cda7183471d" />
+    <UnitTestResult executionId="7172f0dd-d9d2-47d9-bb7e-241d135e2193" testId="7d7845c7-4991-c8e3-18b1-d0aa4afc2255" testName="web.PlaywrightTests.ForecastExceptionHandlingTests.Invalid_forecast_inputs_are_rejected_before_api_or_database(productId: 1, storeId: 1, days: 6)" computerName="DESKTOP-1ST0R2K" duration="00:00:00.2478059" startTime="2026-12-06T16:41:12.3282612+07:00" endTime="2026-12-06T16:41:12.5598656+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7172f0dd-d9d2-47d9-bb7e-241d135e2193" />
+    <UnitTestResult executionId="01a1d77f-d914-494b-84ec-80a93faff79e" testId="4b066da5-7c73-6caa-fa40-bb4ae1683400" testName="web.PlaywrightTests.ForecastExceptionHandlingTests.Forecast_api_empty_forecast_is_rejected" computerName="DESKTOP-1ST0R2K" duration="00:00:00.0037689" startTime="2026-12-06T16:41:12.5999789+07:00" endTime="2026-12-06T16:41:12.6001323+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="01a1d77f-d914-494b-84ec-80a93faff79e" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="web.PlaywrightTests.ForecastExceptionHandlingTests.Forecast_api_errors_include_status_and_detail(statusCode: BadRequest, body: &quot;{\&quot;detail\&quot;:\&quot;invalid input\&quot;}&quot;, expectedStatus: &quot;400&quot;, expectedDetail: &quot;invalid input&quot;)" storage="c:\users\user\desktop\datn\src\web\web.playwrighttests\bin\debug\net10.0\web.playwrighttests.dll" id="c3bf2e28-c1aa-e1ca-5ebc-b6e327f0df18">
+      <Execution id="022b74c5-3e1b-4119-b97a-782514aca084" />
+      <TestMethod codeBase="C:\Users\User\Desktop\DATN\SRC\web\web.PlaywrightTests\bin\Debug\net10.0\web.PlaywrightTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="web.PlaywrightTests.ForecastExceptionHandlingTests" name="Forecast_api_errors_include_status_and_detail" />
+    </UnitTest>
+    <UnitTest name="web.PlaywrightTests.ForecastExceptionHandlingTests.Invalid_forecast_inputs_are_rejected_before_api_or_database(productId: 1, storeId: 0, days: 7)" storage="c:\users\user\desktop\datn\src\web\web.playwrighttests\bin\debug\net10.0\web.playwrighttests.dll" id="f05b1cde-e88c-b3ab-e9e2-8332da86df74">
+      <Execution id="893dc401-ea1f-469b-a427-5035f6bce1e4" />
+      <TestMethod codeBase="C:\Users\User\Desktop\DATN\SRC\web\web.PlaywrightTests\bin\Debug\net10.0\web.PlaywrightTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="web.PlaywrightTests.ForecastExceptionHandlingTests" name="Invalid_forecast_inputs_are_rejected_before_api_or_database" />
+    </UnitTest>
+    <UnitTest name="web.PlaywrightTests.ForecastExceptionHandlingTests.Forecast_api_malformed_json_is_not_treated_as_success" storage="c:\users\user\desktop\datn\src\web\web.playwrighttests\bin\debug\net10.0\web.playwrighttests.dll" id="9a12f7de-ef1b-fa5a-df29-8307e69df59a">
+      <Execution id="3b3e7cd3-2c83-42a5-8191-60c9407b3d28" />
+      <TestMethod codeBase="C:\Users\User\Desktop\DATN\SRC\web\web.PlaywrightTests\bin\Debug\net10.0\web.PlaywrightTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="web.PlaywrightTests.ForecastExceptionHandlingTests" name="Forecast_api_malformed_json_is_not_treated_as_success" />
+    </UnitTest>
+    <UnitTest name="web.PlaywrightTests.ForecastExceptionHandlingTests.Invalid_forecast_inputs_are_rejected_before_api_or_database(productId: 1, storeId: 1, days: 6)" storage="c:\users\user\desktop\datn\src\web\web.playwrighttests\bin\debug\net10.0\web.playwrighttests.dll" id="7d7845c7-4991-c8e3-18b1-d0aa4afc2255">
+      <Execution id="7172f0dd-d9d2-47d9-bb7e-241d135e2193" />
+      <TestMethod codeBase="C:\Users\User\Desktop\DATN\SRC\web\web.PlaywrightTests\bin\Debug\net10.0\web.PlaywrightTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="web.PlaywrightTests.ForecastExceptionHandlingTests" name="Invalid_forecast_inputs_are_rejected_before_api_or_database" />
+    </UnitTest>
+    <UnitTest name="web.PlaywrightTests.ForecastExceptionHandlingTests.Invalid_forecast_inputs_are_rejected_before_api_or_database(productId: 1, storeId: 1, days: 30)" storage="c:\users\user\desktop\datn\src\web\web.playwrighttests\bin\debug\net10.0\web.playwrighttests.dll" id="6c6974b2-9ac9-7605-41b0-eda3d12aa369">
+      <Execution id="40f7f68f-71a7-4111-9705-ce99b2c9c3b4" />
+      <TestMethod codeBase="C:\Users\User\Desktop\DATN\SRC\web\web.PlaywrightTests\bin\Debug\net10.0\web.PlaywrightTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="web.PlaywrightTests.ForecastExceptionHandlingTests" name="Invalid_forecast_inputs_are_rejected_before_api_or_database" />
+    </UnitTest>
+    <UnitTest name="web.PlaywrightTests.ForecastExceptionHandlingTests.Forecast_api_timeout_is_propagated" storage="c:\users\user\desktop\datn\src\web\web.playwrighttests\bin\debug\net10.0\web.playwrighttests.dll" id="ea84105d-683b-4f69-d737-9dac29d52fe5">
+      <Execution id="c50c7444-cdb8-48d7-a6f4-6d676a39ee85" />
+      <TestMethod codeBase="C:\Users\User\Desktop\DATN\SRC\web\web.PlaywrightTests\bin\Debug\net10.0\web.PlaywrightTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="web.PlaywrightTests.ForecastExceptionHandlingTests" name="Forecast_api_timeout_is_propagated" />
+    </UnitTest>
+    <UnitTest name="web.PlaywrightTests.ForecastExceptionHandlingTests.Invalid_forecast_inputs_are_rejected_before_api_or_database(productId: 0, storeId: 1, days: 7)" storage="c:\users\user\desktop\datn\src\web\web.playwrighttests\bin\debug\net10.0\web.playwrighttests.dll" id="7d3d3a7b-32c6-9c90-88ca-2a5baea82b38">
+      <Execution id="9ec7cfc2-2f1e-45a5-8a1f-0f30c3e16e4f" />
+      <TestMethod codeBase="C:\Users\User\Desktop\DATN\SRC\web\web.PlaywrightTests\bin\Debug\net10.0\web.PlaywrightTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="web.PlaywrightTests.ForecastExceptionHandlingTests" name="Invalid_forecast_inputs_are_rejected_before_api_or_database" />
+    </UnitTest>
+    <UnitTest name="web.PlaywrightTests.ForecastExceptionHandlingTests.Forecast_api_empty_forecast_is_rejected" storage="c:\users\user\desktop\datn\src\web\web.playwrighttests\bin\debug\net10.0\web.playwrighttests.dll" id="4b066da5-7c73-6caa-fa40-bb4ae1683400">
+      <Execution id="01a1d77f-d914-494b-84ec-80a93faff79e" />
+      <TestMethod codeBase="C:\Users\User\Desktop\DATN\SRC\web\web.PlaywrightTests\bin\Debug\net10.0\web.PlaywrightTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="web.PlaywrightTests.ForecastExceptionHandlingTests" name="Forecast_api_empty_forecast_is_rejected" />
+    </UnitTest>
+    <UnitTest name="web.PlaywrightTests.ForecastExceptionHandlingTests.Health_endpoint_http_error_includes_status" storage="c:\users\user\desktop\datn\src\web\web.playwrighttests\bin\debug\net10.0\web.playwrighttests.dll" id="a74c547b-0bc0-ddc5-adec-aa4b7a5f8d7c">
+      <Execution id="a36feed1-8368-406f-9406-8cda7183471d" />
+      <TestMethod codeBase="C:\Users\User\Desktop\DATN\SRC\web\web.PlaywrightTests\bin\Debug\net10.0\web.PlaywrightTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="web.PlaywrightTests.ForecastExceptionHandlingTests" name="Health_endpoint_http_error_includes_status" />
+    </UnitTest>
+    <UnitTest name="web.PlaywrightTests.ForecastExceptionHandlingTests.Forecast_api_errors_include_status_and_detail(statusCode: InternalServerError, body: &quot;{\&quot;detail\&quot;:\&quot;inference failed\&quot;}&quot;, expectedStatus: &quot;500&quot;, expectedDetail: &quot;inference failed&quot;)" storage="c:\users\user\desktop\datn\src\web\web.playwrighttests\bin\debug\net10.0\web.playwrighttests.dll" id="07c5fefa-8aab-7c74-f48f-e8fad1fc2f4f">
+      <Execution id="bab79385-b971-46aa-bdb2-36b88e8c5455" />
+      <TestMethod codeBase="C:\Users\User\Desktop\DATN\SRC\web\web.PlaywrightTests\bin\Debug\net10.0\web.PlaywrightTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="web.PlaywrightTests.ForecastExceptionHandlingTests" name="Forecast_api_errors_include_status_and_detail" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="9a12f7de-ef1b-fa5a-df29-8307e69df59a" executionId="3b3e7cd3-2c83-42a5-8191-60c9407b3d28" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f05b1cde-e88c-b3ab-e9e2-8332da86df74" executionId="893dc401-ea1f-469b-a427-5035f6bce1e4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="07c5fefa-8aab-7c74-f48f-e8fad1fc2f4f" executionId="bab79385-b971-46aa-bdb2-36b88e8c5455" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ea84105d-683b-4f69-d737-9dac29d52fe5" executionId="c50c7444-cdb8-48d7-a6f4-6d676a39ee85" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6c6974b2-9ac9-7605-41b0-eda3d12aa369" executionId="40f7f68f-71a7-4111-9705-ce99b2c9c3b4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c3bf2e28-c1aa-e1ca-5ebc-b6e327f0df18" executionId="022b74c5-3e1b-4119-b97a-782514aca084" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7d3d3a7b-32c6-9c90-88ca-2a5baea82b38" executionId="9ec7cfc2-2f1e-45a5-8a1f-0f30c3e16e4f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a74c547b-0bc0-ddc5-adec-aa4b7a5f8d7c" executionId="a36feed1-8368-406f-9406-8cda7183471d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7d7845c7-4991-c8e3-18b1-d0aa4afc2255" executionId="7172f0dd-d9d2-47d9-bb7e-241d135e2193" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4b066da5-7c73-6caa-fa40-bb4ae1683400" executionId="01a1d77f-d914-494b-84ec-80a93faff79e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="10" executed="10" passed="10" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.15)&#xD;
+[xUnit.net 00:00:00.26]   Discovering: web.PlaywrightTests&#xD;
+[xUnit.net 00:00:00.34]   Discovered:  web.PlaywrightTests&#xD;
+[xUnit.net 00:00:00.37]   Starting:    web.PlaywrightTests&#xD;
+[xUnit.net 00:00:01.77]   Finished:    web.PlaywrightTests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

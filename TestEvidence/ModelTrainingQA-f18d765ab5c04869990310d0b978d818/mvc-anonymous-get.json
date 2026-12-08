@@ -1,0 +1,5 @@
+﻿{
+    "statusCode":  "302",
+    "location":  "https://localhost:7202/Account/Login?ReturnUrl=%2FModelTraining",
+    "note":  "Anonymous GET only; no cookie or credentials supplied; no POST."
+}

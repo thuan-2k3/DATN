@@ -1,0 +1,59 @@
+﻿{
+  "scope": "Python inference API only; no MVC persistence test",
+  "request": {
+    "csharp": {
+      "type": "ForecastApiRequest",
+      "json": {
+        "product_id": "string",
+        "history": "array<ForecastHistoryItem>",
+        "days": "integer"
+      },
+      "history_item": {
+        "product_id": "string",
+        "date": "yyyy-MM-dd string",
+        "quantity": "double/JSON number",
+        "price": "double/JSON number"
+      }
+    },
+    "python": {
+      "type": "ForecastRequest",
+      "json": {
+        "product_id": "string (required)",
+        "history": "array<HistoryRow> (required)",
+        "days": "integer (default 28)"
+      },
+      "history_item": {
+        "product_id": "string",
+        "date": "string parsed as date",
+        "quantity": "number",
+        "price": "number"
+      }
+    }
+  },
+  "response": {
+    "python_json_fields": ["success", "active_model", "product_id", "history_days", "forecast_days", "last_history_date", "forecast", "statistics"],
+    "forecast_item_fields": ["product_id", "date", "prediction"],
+    "statistics_fields": ["minimum", "maximum", "mean", "total"],
+    "csharp_dto_maps_all_fields": true
+  },
+  "validation": {
+    "mvc_supported_horizons": [7, 14, 28],
+    "api_accepts_days": "1..28",
+    "minimum_history_rows": 63,
+    "duplicate_dates_rejected": true,
+    "negative_quantity_rejected": true,
+    "product_id_must_match_history": true
+  },
+  "mapping": {
+    "mvc_product_id_source": "SQL Products.ProductId integer converted invariantly to string",
+    "python_product_id_use": "opaque grouping/echo only; not a LightGBM feature",
+    "store_id": "used by MVC SQL filter, not sent to Python",
+    "model_features": 32
+  },
+  "persistence_boundary": {
+    "python_post_forecast": "in-memory validation and inference; no SQL/file/model-registry writes in route",
+    "mvc_post_forecast_run": "persists ModelVersions, ForecastRuns and ForecastDetails in an EF transaction",
+    "training_csv_or_sql": "writes SQL training-run state and can write model artifacts/metadata/registry",
+    "model_activation": "changes Python active-model files and SQL ModelVersions flags"
+  }
+}
